@@ -1,0 +1,6 @@
+__pycache__/
+arcgis/lib/
+*.pyt.xml
+samples/*.gdb/
+validation/data/
+dist/
